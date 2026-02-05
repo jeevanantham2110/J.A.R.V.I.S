@@ -1,0 +1,8 @@
+speechrecognition
+pyttsx3
+textblob
+requests
+python-dotenv
+PyWhatKit
+tkinter
+```
